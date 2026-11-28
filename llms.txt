@@ -1,6 +1,6 @@
 # Arshat Ali
 
-> Arshat Ali is an Odoo developer from Thiruvarur, Tamil Nadu, India. He writes Odoo add-ons for upgrades, access control, backups, APIs and AI, and publishes them on the Odoo Apps Store under the name ModuleDex. Twenty-six add-ons are live, for Odoo 17 to 20 (23 on Odoo 17, 23 on Odoo 18, 26 on Odoo 19, 25 on Odoo 20). He has worked with Odoo since March 2024 and is open to Odoo roles, including abroad, and to freelance work.
+> Arshat Ali is an Odoo developer from Thiruvarur, Tamil Nadu, India. He writes Odoo add-ons for upgrades, access control, backups, APIs and AI, and publishes them on the Odoo Apps Store under the name ModuleDex. Thirty-three add-ons are live, for Odoo 17 to 20 (30 on Odoo 17, 31 on Odoo 18, 33 on Odoo 19, 32 on Odoo 20). He has worked with Odoo since March 2024 and is open to Odoo roles, including abroad, and to freelance work.
 
 ## Pages
 
@@ -30,6 +30,13 @@
 - [MCP OAuth 2.1](https://apps.odoo.com/apps/modules/19.0/mdx_mcp_oauth/): OAuth 2.1 sign-in so claude.ai, ChatGPT and phones can connect to the MCP server.
 - [Password Policy](https://apps.odoo.com/apps/modules/19.0/mdx_password_policy/): free; password expiry, history, complexity rules and forced changes.
 - [SAML SSO and SCIM](https://apps.odoo.com/apps/modules/19.0/mdx_saml_scim/): SAML 2.0 single sign-on and SCIM provisioning.
+- [File Manager](https://apps.odoo.com/apps/modules/19.0/mdx_cloud_files/): folders, upload, per-folder access lists, and two-way sync with OneDrive, SharePoint, Google Drive, Dropbox or a server folder.
+- [Shared Login](https://apps.odoo.com/apps/modules/19.0/mdx_shared_login/): one shared terminal user, employees sign in by PIN or badge, and every change is recorded under the employee.
+- [Audit Log](https://apps.odoo.com/apps/modules/19.0/mdx_audit_log/): free; who changed which field, from what to what and when, and who deleted a record.
+- [Meta Pixel and Google Ads Tracking](https://apps.odoo.com/apps/modules/19.0/mdx_shop_tracking/): Meta Pixel with the Conversions API, Google Ads conversions, GA4 ecommerce events and Google Tag Manager for the Odoo shop, after cookie consent.
+- [Mass Editing](https://apps.odoo.com/apps/modules/19.0/mdx_mass_editing/): free; change many fields on many records at once from any list, with a preview and a history.
+- [Product Label Designer](https://apps.odoo.com/apps/modules/19.0/mdx_label_designer/): drag and drop barcode labels, price tags and shelf labels, printed as PDF or ZPL.
+- [Lost Email Inbox](https://apps.odoo.com/apps/modules/19.0/mdx_mail_rescue/): incoming email that matches no alias or thread is kept instead of dropped, and routed to any record.
 Six more are listed on the author page: an SQL query builder, an XML ID finder, an access rights simulator, a BigCommerce connector, Claude and Ollama for Odoo's AI, and a tool that keeps debug mode on.
 
 - [All ModuleDex add-ons](https://apps.odoo.com/apps/modules/browse?author=ModuleDex)

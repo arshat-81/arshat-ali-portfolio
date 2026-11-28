@@ -63,7 +63,7 @@
       '<span class="d">$</span> odoo-bin -d arshat_ali -i arshat_ali --test-enable',
       G + 'odoo.modules.loading: loading 1 modules...',
       G + 'odoo.modules.loading: Loading module arshat_ali (1/1)',
-      G + 'odoo.modules.module: 26 add-ons, 4 versions, 1 person',
+      G + 'odoo.modules.module: 33 add-ons, 4 versions, 1 person',
       G + 'odoo.tests.result: 0 failed, 0 error(s) of 355 tests',
       G + 'odoo.service.server: HTTP service running on arshat-ali.runs-on.dev'
     ];
@@ -122,7 +122,7 @@
   }
   function countAll() { $$("[data-count]").forEach(function (el) { el.textContent = el.getAttribute("data-count"); }); }
 
-  /* ---------- add-ons by Odoo version (from the store listings on 8 November 2026) ---------- */
+  /* ---------- add-ons by Odoo version (from the store listings on 28 November 2026) ---------- */
   var MODS = [
     ["ai_module_migrator", "Module Migration AI", [17, 18, 19, 20]],
     ["mdx_mcp_server", "Claude Connector for Odoo", [17, 18, 19, 20]],
@@ -147,9 +147,16 @@
     ["mdx_mcp_customize", "AI Customization", [17, 18, 19, 20]],
     ["mdx_mcp_dev", "MCP Developer Tools", [17, 18, 19, 20]],
     ["mdx_mcp_oauth", "MCP OAuth 2.1", [17, 18, 19, 20]],
-    ["mdx_password_policy", "Password Policy", [17, 19, 20]],
+    ["mdx_password_policy", "Password Policy", [17, 18, 19, 20]],
     ["mdx_saml_scim", "SAML SSO and SCIM", [17, 18, 19, 20]],
-    ["mdx_ai_providers", "Claude and Ollama for Odoo AI", [19]]
+    ["mdx_ai_providers", "Claude and Ollama for Odoo AI", [19]],
+    ["mdx_cloud_files", "File Manager", [17, 18, 19, 20]],
+    ["mdx_shared_login", "Shared Login", [17, 18, 19, 20]],
+    ["mdx_audit_log", "Audit Log", [17, 18, 19, 20]],
+    ["mdx_shop_tracking", "Meta Pixel and Google Ads Tracking", [17, 18, 19, 20]],
+    ["mdx_mass_editing", "Mass Editing", [17, 18, 19, 20]],
+    ["mdx_label_designer", "Product Label Designer", [17, 18, 19, 20]],
+    ["mdx_mail_rescue", "Lost Email Inbox", [17, 18, 19, 20]]
   ];
   var selected = 0;
   function selectVersion(v) {
